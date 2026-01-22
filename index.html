@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airport Parking PLP – AI Re-rank Demo</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <header>
+    <div class="row" style="justify-content: space-between;">
+      <div class="row">
+        <div style="font-weight:900;">Airport Parking PLP</div>
+        <span class="pill">Airport: LGW</span>
+        <span class="pill">Dates: 12–19 Feb</span>
+        <span class="pill">Passengers: 2</span>
+      </div>
+
+      <div class="row">
+        <button id="resetBtn" class="btn">Reset</button>
+        <button id="assistantBtn" class="btn primary">Help me choose</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <!-- Left: PLP -->
+          <div class="card">
+        <h2>AI Assistant</h2>
+        <div class="content">
+          <div class="notice">
+            This prototype maps preferences → weights/filters → re-ranking.
+            In production you’d swap the scoring function for a server-side ranking model.
+          </div>
+
+          <div class="hr"></div>
+
+          <label>
+            <div class="small">What matters most?</div>
+            <select id="priority">
+              <option value="BALANCED">Balanced</option>
+              <option value="CHEAPEST">Cheapest</option>
+              <option value="CLOSEST">Closest / least hassle</option>
+              <option value="FASTEST">Fastest transfer</option>
+              <option value="MOST_TRUSTED">Best reviews</option>
+            </select>
+          </label>
+
+          <div style="height: 10px;"></div>
+
+          <label>
+            <div class="small">Need free cancellation?</div>
+            <select id="cancellable">
+              <option value="NO_PREF">No preference</option>
+              <option value="YES">Yes</option>
+              <option value="NO">No</option>
+            </select>
+          </label>
+
+          <div style="height: 10px;"></div>
+
+          <label>
+            <div class="small">Optional: tell me more</div>
+            <textarea id="freeText" placeholder="e.g. early flight, kids + luggage, want stress-free, don’t want shuttles"></textarea>
+          </label>
+
+          <div style="height: 12px;"></div>
+
+          <div class="row">
+            <button id="applyBtn" class="btn primary">Apply AI recommendations</button>
+            <button id="showJsonBtn" class="btn">Show AI JSON</button>
+          </div>
+
+          <div style="height: 10px;"></div>
+          <pre id="jsonOut" class="notice" style="display:none; white-space: pre-wrap; overflow:auto;"></pre>
+        </div>
+      </div>
+      
+
+      <!-- Right: Assistant -->
+   <div class="card">
+        <h2>Results</h2>
+        <div class="content">
+          <div class="row" style="justify-content: space-between;">
+            <div class="controls" style="flex: 1;">
+              <label style="min-width: 220px;">
+                <div class="small">Sort</div>
+                <select id="sortSelect">
+                  <option value="RECOMMENDED">Recommended</option>
+                  <option value="PRICE_ASC">Price (low → high)</option>
+                  <option value="TRANSFER_ASC">Transfer time (fastest)</option>
+                  <option value="RATING_DESC">Rating (highest)</option>
+                </select>
+              </label>
+
+              <label style="min-width: 220px;">
+                <div class="small">Show</div>
+                <select id="showSelect">
+                  <option value="TOP_AND_ALL">Top picks + all</option>
+                  <option value="TOP_ONLY">Top picks only (demo)</option>
+                  <option value="ALL">All options</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="notice" style="max-width: 420px;">
+              <div style="font-weight:800;">AI mode:</div>
+              <div id="aiSummary" class="small">Off (standard recommended ranking)</div>
+            </div>
+          </div>
+
+          <div class="hr"></div>
+
+          <div class="kpi" id="kpi"></div>
+
+          <div class="hr"></div>
+
+          <div id="topPicks" class="list"></div>
+          <div id="allResults" class="list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

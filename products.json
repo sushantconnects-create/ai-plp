@@ -1,0 +1,22 @@
+[
+  {"id":"lgw-001","name":"Purple Parking Park & Ride","price_gbp":74.99,"distance_km":7.2,"transfer_min":12,"rating":4.5,"reviews_count":12840,"cancellable":true,"type":"PARK_RIDE","availability":18},
+  {"id":"lgw-002","name":"Official On-Airport Long Stay","price_gbp":129.00,"distance_km":1.5,"transfer_min":6,"rating":4.6,"reviews_count":9420,"cancellable":true,"type":"ON_AIRPORT","availability":9},
+  {"id":"lgw-003","name":"Meet & Greet Premium","price_gbp":168.00,"distance_km":0.3,"transfer_min":1,"rating":4.7,"reviews_count":4020,"cancellable":true,"type":"MEET_GREET","availability":6},
+  {"id":"lgw-004","name":"Budget Park & Ride Saver","price_gbp":58.50,"distance_km":10.5,"transfer_min":18,"rating":4.2,"reviews_count":2310,"cancellable":false,"type":"PARK_RIDE","availability":22},
+  {"id":"lgw-005","name":"Valet Meet & Greet Express","price_gbp":152.00,"distance_km":0.2,"transfer_min":1,"rating":4.4,"reviews_count":980,"cancellable":true,"type":"MEET_GREET","availability":4},
+  {"id":"lgw-006","name":"Secure Park & Ride Plus","price_gbp":86.00,"distance_km":6.8,"transfer_min":10,"rating":4.6,"reviews_count":6240,"cancellable":true,"type":"PARK_RIDE","availability":12},
+  {"id":"lgw-007","name":"Walking Distance Short Stay","price_gbp":145.00,"distance_km":0.8,"transfer_min":0,"rating":4.3,"reviews_count":3100,"cancellable":true,"type":"ON_AIRPORT","availability":3},
+  {"id":"lgw-008","name":"Off-Airport Value Parking","price_gbp":66.00,"distance_km":9.8,"transfer_min":16,"rating":4.1,"reviews_count":5400,"cancellable":true,"type":"PARK_RIDE","availability":25},
+  {"id":"lgw-009","name":"On-Airport Mid Stay","price_gbp":118.00,"distance_km":1.1,"transfer_min":4,"rating":4.5,"reviews_count":11020,"cancellable":false,"type":"ON_AIRPORT","availability":11},
+  {"id":"lgw-010","name":"Meet & Greet Standard","price_gbp":139.00,"distance_km":0.4,"transfer_min":1,"rating":4.6,"reviews_count":7600,"cancellable":true,"type":"MEET_GREET","availability":8},
+  {"id":"lgw-011","name":"Park & Ride Family Value","price_gbp":79.00,"distance_km":8.1,"transfer_min":14,"rating":4.4,"reviews_count":8820,"cancellable":true,"type":"PARK_RIDE","availability":15},
+  {"id":"lgw-012","name":"Ultra Budget Shuttle Lot","price_gbp":52.00,"distance_km":12.2,"transfer_min":22,"rating":3.9,"reviews_count":690,"cancellable":false,"type":"PARK_RIDE","availability":30},
+  {"id":"lgw-013","name":"Trusted Park & Ride Gold","price_gbp":92.00,"distance_km":6.2,"transfer_min":9,"rating":4.7,"reviews_count":15440,"cancellable":true,"type":"PARK_RIDE","availability":10},
+  {"id":"lgw-014","name":"Official Premium On-Airport","price_gbp":159.00,"distance_km":0.9,"transfer_min":2,"rating":4.7,"reviews_count":5200,"cancellable":true,"type":"ON_AIRPORT","availability":5},
+  {"id":"lgw-015","name":"No-Frills Park & Ride","price_gbp":61.00,"distance_km":11.0,"transfer_min":20,"rating":4.0,"reviews_count":1410,"cancellable":true,"type":"PARK_RIDE","availability":19},
+  {"id":"lgw-016","name":"Fast Transfer Park & Ride","price_gbp":88.00,"distance_km":5.5,"transfer_min":7,"rating":4.3,"reviews_count":3990,"cancellable":true,"type":"PARK_RIDE","availability":14},
+  {"id":"lgw-017","name":"Meet & Greet Business","price_gbp":175.00,"distance_km":0.3,"transfer_min":1,"rating":4.8,"reviews_count":2100,"cancellable":true,"type":"MEET_GREET","availability":2},
+  {"id":"lgw-018","name":"On-Airport Economy","price_gbp":110.00,"distance_km":1.8,"transfer_min":6,"rating":4.2,"reviews_count":8740,"cancellable":true,"type":"ON_AIRPORT","availability":13},
+  {"id":"lgw-019","name":"Park & Ride Reliable","price_gbp":83.00,"distance_km":7.6,"transfer_min":12,"rating":4.5,"reviews_count":13300,"cancellable":false,"type":"PARK_RIDE","availability":16},
+  {"id":"lgw-020","name":"Stress-Free Valet Plus","price_gbp":160.00,"distance_km":0.2,"transfer_min":1,"rating":4.6,"reviews_count":3550,"cancellable":true,"type":"MEET_GREET","availability":7}
+]
